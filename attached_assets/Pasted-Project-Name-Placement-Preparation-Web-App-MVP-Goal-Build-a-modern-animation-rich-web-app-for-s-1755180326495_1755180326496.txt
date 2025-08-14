@@ -1,0 +1,106 @@
+Project Name: Placement Preparation Web App (MVP)
+Goal: Build a modern, animation-rich web app for student placement prep that includes aptitude tests, group discussions, weekly coding challenges, and a performance dashboard.
+
+Tech Stack:
+
+Frontend: Next.js (App Router), Tailwind CSS, Framer Motion, Lottie for animations
+
+Backend & Auth: Firebase Authentication (Email/Password, Google Sign-In)
+
+Database: Firebase Firestore (for user data, questions, results, GD messages)
+
+Hosting: Vercel
+
+AI Integration: OpenAI/Gemini API for question generation & GD topics
+
+Weekly Coding Challenge: LeetCode API or scraper
+
+State Management: Zustand or React Context API
+
+Core Features:
+
+User Authentication
+
+Firebase Auth with Email/Password & Google login
+
+Role-based (Admin / Student)
+
+Auth-protected routes
+
+Aptitude Test Module
+
+Multiple choice format with timer & auto-submit
+
+Question sources: preloaded bank + AI-generated (OpenAI/Gemini)
+
+Show results instantly & save to Firestore
+
+Group Discussion (GD) Module
+
+AI-generated topics (general or domain-specific)
+
+Real-time text discussion board (Firestore or Realtime DB)
+
+Optional speech-to-text for user input
+
+Weekly Coding Challenge
+
+Fetch one random problem from LeetCode weekly
+
+Track solved/unsolved per user
+
+Leaderboard for weekly scores
+
+Dashboard
+
+Shows aptitude scores, GD participation, coding challenge status
+
+Personal best stats, streaks, and progress graphs
+
+Admin Dashboard
+
+Upload MCQ question banks
+
+View & filter student performance
+
+Moderate GD topics/sessions
+
+UI/UX Guidelines:
+
+Glassmorphism + gradient backgrounds
+
+Rounded corners, shadows, smooth hover effects
+
+Framer Motion for page transitions, animated test progress bars, pop-in modals
+
+Lottie animations for success/fail states
+
+Dark & Light mode toggle
+
+Fully responsive (mobile-first)
+
+Development Steps:
+
+Set up Next.js, Tailwind, Framer Motion, Firebase config
+
+Build Auth pages & protect routes based on roles
+
+Implement Aptitude Test UI, timer, submission, result storage
+
+Integrate AI question generator & topic generator
+
+Build GD module with real-time updates
+
+Implement Weekly Coding Challenge with LeetCode API
+
+Create Dashboard & Admin dashboard
+
+Add animations, loading states, and polish UI
+
+Deliver code with:
+
+Firebase config separated into .env variables
+
+Modular components for reusability
+
+Fully functional MVP deployed on Vercel
